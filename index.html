@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <div class="bg-slate-900 text-white py-16 text-center">
+    <h1 class="text-3xl font-semibold tracking-wide">CHECKOUT</h1>
+    <p class="text-gray-400 mt-2 text-sm">Home / Shop</p>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 py-10">
+
+    <!-- Coupon -->
+    <div class="bg-gray-200 rounded-md p-4 text-center mb-10">
+      Have a coupon?
+      <span class="text-orange-500 font-semibold cursor-pointer">
+        Click here to enter your code
+      </span>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+      <!-- Left Side -->
+      <div class="lg:col-span-2">
+
+        <h2 class="text-xl font-semibold mb-6">Billing Details</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" placeholder="First Name" class="input">
+          <input type="text" placeholder="Last Name" class="input">
+          <input type="email" placeholder="Email Address" class="input">
+          <input type="text" placeholder="Phone Number" class="input">
+        </div>
+
+        <input type="text" placeholder="Company" class="input mt-4">
+        <input type="text" placeholder="Address" class="input mt-4">
+        <input type="text" placeholder="Apartment, unit etc (optional)" class="input mt-4">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+          <input type="text" placeholder="Town/City" class="input">
+          <input type="text" placeholder="State" class="input">
+          <input type="text" placeholder="Zip Code" class="input">
+          <input type="text" placeholder="Country" class="input">
+        </div>
+
+        <h2 class="text-xl font-semibold mt-10 mb-4">Additional Information</h2>
+        <textarea placeholder="Write a message"
+          class="w-full border border-gray-300 rounded-md p-3 h-32 focus:outline-none focus:ring-2 focus:ring-orange-400"></textarea>
+
+      </div>
+
+      <!-- Right Side -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+
+        <h3 class="text-lg font-semibold mb-6">Your Order</h3>
+
+        <div class="flex justify-between mb-2 text-sm">
+          <span>Product Name</span>
+          <span>$10.33</span>
+        </div>
+
+        <div class="flex justify-between mb-2 text-sm">
+          <span>Subtotal</span>
+          <span>$10.33</span>
+        </div>
+
+        <div class="flex justify-between mb-2 text-sm">
+          <span>Shipping</span>
+          <span>$0.00</span>
+        </div>
+
+        <div class="flex justify-between border-t pt-3 mt-3 font-semibold">
+          <span>Total</span>
+          <span>$20.00</span>
+        </div>
+
+        <div class="mt-6 space-y-2 text-sm">
+          <label class="flex items-center gap-2">
+            <input type="radio" name="payment" checked class="accent-orange-500">
+            Direct bank transfer
+          </label>
+          <label class="flex items-center gap-2">
+            <input type="radio" name="payment" class="accent-orange-500">
+            Cash on delivery
+          </label>
+        </div>
+
+        <button
+          class="mt-6 w-full bg-orange-500 hover:bg-orange-600 text-white py-3 rounded-md transition">
+          Place your Order →
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Reusable Input Style -->
+  <style>
+    .input {
+      @apply w-full border border-gray-300 rounded-md p-3
+      focus:outline-none focus:ring-2 focus:ring-orange-400;
+    }
+  </style>
+
+</body>
+</html>
